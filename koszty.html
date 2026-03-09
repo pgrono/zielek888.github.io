@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koszty sklepu internetowego - PrestaShop vs WooCommerce</title>
+    <meta name="description" content="Szczegółowe porównanie kosztów prowadzenia sklepu na PrestaShop i WooCommerce. Hosting, szablony, moduły, wtyczki - ile zapłacisz w pierwszym roku i kolejnych.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans leading-relaxed">
+    <header class="bg-violet-800 text-white sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-bold tracking-tight">WP vs PrestaShop</a>
+            <nav class="hidden md:flex gap-5 text-sm text-violet-200">
+                <a href="index.html" class="hover:text-white transition-colors">Start</a>
+                <a href="porownanie.html" class="hover:text-white transition-colors">Porównanie</a>
+                <a href="woocommerce.html" class="hover:text-white transition-colors">WooCommerce</a>
+                <a href="prestashop-zalety.html" class="hover:text-white transition-colors">PrestaShop</a>
+                <a href="koszty.html" class="hover:text-white transition-colors">Koszty</a>
+                <a href="migracja.html" class="hover:text-white transition-colors">Migracja</a>
+                <a href="dla-kogo.html" class="hover:text-white transition-colors">Dla kogo?</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden text-violet-200 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+        <nav id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2 text-sm text-violet-200 border-t border-violet-700">
+            <a href="index.html" class="block py-1 hover:text-white">Start</a>
+            <a href="porownanie.html" class="block py-1 hover:text-white">Porównanie</a>
+            <a href="woocommerce.html" class="block py-1 hover:text-white">WooCommerce</a>
+            <a href="prestashop-zalety.html" class="block py-1 hover:text-white">PrestaShop</a>
+            <a href="koszty.html" class="block py-1 hover:text-white">Koszty</a>
+            <a href="migracja.html" class="block py-1 hover:text-white">Migracja</a>
+            <a href="dla-kogo.html" class="block py-1 hover:text-white">Dla kogo?</a>
+        </nav>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-4 py-12">
+        <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Koszty sklepu internetowego &ndash; PrestaShop vs WooCommerce</h1>
+
+        <p class="mb-4 text-gray-700">Obie platformy są darmowe. To prawda, ale tylko częściowa. Sam silnik sklepu nie kosztuje nic. Natomiast hosting, szablon, moduły i czas poświęcony na konfigurację to już realne wydatki. Poniżej rozbijam koszty na konkretne kategorie, żebyś mógł oszacować budżet przed startem.</p>
+
+        <p class="mb-4 text-gray-700">Jeśli zastanawiasz się nad ogólnymi różnicami między platformami, zajrzyj do <a href="porownanie.html" class="text-violet-700 hover:text-violet-900 underline">szczegółowego porównania PrestaShop i WooCommerce</a>.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Hosting</h2>
+
+        <p class="mb-4 text-gray-700">PrestaShop jest bardziej wymagający od <a href="https://strony.olsztyn.pl/tagi/wordpress" target="_blank" rel="noopener" class="text-violet-700 hover:text-violet-900 underline">WordPressa</a> z WooCommerce. Potrzebuje więcej pamięci RAM i lepszego procesora, bo generuje strony produktowe z wieloma wariantami, filtrami i obliczeniami cen. W praktyce wygląda to tak:</p>
+
+        <div class="bg-white rounded-lg p-6 mb-6 shadow-sm border border-gray-100">
+            <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                <li>WooCommerce: hosting współdzielony za 15-50 zł miesięcznie wystarcza dla małego sklepu (do 500 produktów)</li>
+                <li>PrestaShop: potrzebny VPS lub dobry hosting współdzielony za 30-80 zł miesięcznie</li>
+            </ul>
+        </div>
+
+        <p class="mb-4 text-gray-700">Różnica wynosi 15-30 zł miesięcznie, czyli 180-360 zł rocznie. Przy sklepie z obrotami powyżej kilku tysięcy złotych to pomijalna kwota. Przy bardzo małym sklepie hobbystycznym może mieć znaczenie.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Domena</h2>
+
+        <p class="mb-4 text-gray-700">Tu nie ma różnicy między platformami. Domena .pl kosztuje 50-80 zł rocznie. Domena .com.pl to zwykle 30-50 zł. Popularne rozszerzenia jak .eu czy .com wahają się od 40 do 100 zł za rok. Wiele firm hostingowych daje domenę gratis na pierwszy rok przy zakupie hostingu.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Certyfikat SSL</h2>
+
+        <p class="mb-4 text-gray-700">W 2026 roku SSL jest obowiązkowy dla każdego sklepu. Dobra wiadomość: Let's Encrypt oferuje darmowe certyfikaty, które większość hostingów instaluje automatycznie. Płatne certyfikaty SSL (np. z rozszerzoną walidacją) kosztują 100-500 zł rocznie, ale dla typowego sklepu nie są potrzebne. Koszt: 0 zł na obu platformach.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Szablon i motyw</h2>
+
+        <p class="mb-4 text-gray-700">Oba systemy mają darmowe szablony, ale ich jakość jest przeciętna. Profesjonalny, płatny szablon to wydatek jednorazowy:</p>
+
+        <div class="bg-white rounded-lg p-6 mb-6 shadow-sm border border-gray-100">
+            <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                <li>WooCommerce: motywy od 150 do 400 zł (ThemeForest, Flavor itp.)</li>
+                <li>PrestaShop: szablony od 250 do 800 zł (oficjalny marketplace, ThemeForest)</li>
+            </ul>
+        </div>
+
+        <p class="mb-4 text-gray-700">Szablony PrestaShop są droższe, bo zawierają więcej wbudowanych funkcji e-commerce. Motyw WooCommerce często wymaga dokupienia wtyczek, które w szablonie PrestaShop są już zintegrowane. Więcej o szablonach przeczytasz na stronie o <a href="prestashop-zalety.html" class="text-violet-700 hover:text-violet-900 underline">zaletach PrestaShop</a>.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Moduły i wtyczki</h2>
+
+        <p class="mb-4 text-gray-700">To największa różnica kosztowa. WordPress ma tysiące darmowych wtyczek. Wiele z nich jest naprawdę dobra. PrestaShop ma mniejszy ekosystem darmowych modułów, a płatne moduły kosztują od 50 do 300 zł za sztukę.</p>
+
+        <p class="mb-4 text-gray-700">Typowy sklep na PrestaShop potrzebuje 3-8 płatnych modułów. To wydatek 300-1500 zł. Sklep na WooCommerce można postawić z samymi darmowymi wtyczkami, choć płatne rozszerzenia (np. zaawansowane warianty produktów, subskrypcje) też kosztują 100-400 zł za sztukę.</p>
+
+        <p class="mb-4 text-gray-700">Sprawdzone moduły PrestaShop znajdziesz na <a href="https://prestasoft.pl" target="_blank" rel="noopener" class="text-violet-700 hover:text-violet-900 underline">Prestasoft.pl</a>. Wiele z nich zastępuje kilka osobnych wtyczek, co ostatecznie obniża łączny koszt.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Bramki płatności</h2>
+
+        <p class="mb-4 text-gray-700">Prowizje od transakcji są takie same niezależnie od platformy. Przelewy24, PayU czy Stripe pobierają 1,2-2,5% od transakcji plus stałą opłatę 0,25-0,50 zł. Integracja z popularnymi bramkami jest darmowa na obu platformach. Moduły płatności dla PrestaShop i wtyczki dla WooCommerce są udostępniane bezpłatnie przez operatorów płatności.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Porównanie rocznych kosztów</h2>
+
+        <p class="mb-4 text-gray-700">Poniżej tabelaryczne zestawienie kosztów dla typowego małego sklepu (200-500 produktów):</p>
+
+        <div class="bg-white rounded-lg p-6 mb-6 shadow-sm border border-gray-100 overflow-x-auto">
+            <table class="w-full text-sm text-gray-700">
+                <thead>
+                    <tr class="border-b border-gray-200">
+                        <th class="text-left py-2 pr-4 font-semibold">Kategoria</th>
+                        <th class="text-right py-2 px-4 font-semibold">WooCommerce</th>
+                        <th class="text-right py-2 pl-4 font-semibold">PrestaShop</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-b border-gray-100">
+                        <td class="py-2 pr-4">Hosting (rok)</td>
+                        <td class="text-right py-2 px-4">240-600 zł</td>
+                        <td class="text-right py-2 pl-4">360-960 zł</td>
+                    </tr>
+                    <tr class="border-b border-gray-100">
+                        <td class="py-2 pr-4">Domena</td>
+                        <td class="text-right py-2 px-4">50-80 zł</td>
+                        <td class="text-right py-2 pl-4">50-80 zł</td>
+                    </tr>
+                    <tr class="border-b border-gray-100">
+                        <td class="py-2 pr-4">SSL</td>
+                        <td class="text-right py-2 px-4">0 zł</td>
+                        <td class="text-right py-2 pl-4">0 zł</td>
+                    </tr>
+                    <tr class="border-b border-gray-100">
+                        <td class="py-2 pr-4">Szablon (jednorazowo)</td>
+                        <td class="text-right py-2 px-4">150-400 zł</td>
+                        <td class="text-right py-2 pl-4">250-800 zł</td>
+                    </tr>
+                    <tr class="border-b border-gray-100">
+                        <td class="py-2 pr-4">Moduły/wtyczki</td>
+                        <td class="text-right py-2 px-4">0-600 zł</td>
+                        <td class="text-right py-2 pl-4">300-1500 zł</td>
+                    </tr>
+                    <tr class="border-t-2 border-gray-300 font-semibold">
+                        <td class="py-2 pr-4">Razem (pierwszy rok)</td>
+                        <td class="text-right py-2 px-4">440-1680 zł</td>
+                        <td class="text-right py-2 pl-4">960-3340 zł</td>
+                    </tr>
+                    <tr class="font-semibold">
+                        <td class="py-2 pr-4">Kolejne lata (rocznie)</td>
+                        <td class="text-right py-2 px-4">290-680 zł</td>
+                        <td class="text-right py-2 pl-4">410-1040 zł</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="mb-4 text-gray-700">Na papierze WooCommerce wygrywa ceną. Ale te liczby nie mówią wszystkiego. Tańsze rozwiązanie często oznacza więcej pracy własnej, więcej szukania wtyczek i więcej problemów z kompatybilnością.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Ukryte koszty, o których się nie mówi</h2>
+
+        <p class="mb-4 text-gray-700">Najdroższy jest czas. Własny lub programisty. I tu różnice między platformami się zacierają.</p>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Aktualizacje</h3>
+        <p class="mb-4 text-gray-700">WooCommerce wymaga częstych aktualizacji WordPressa, motywu i wtyczek. Każda aktualizacja może coś popsuć. PrestaShop aktualizuje się rzadziej, ale sam proces bywa bardziej skomplikowany. W obu przypadkach warto mieć budżet 500-2000 zł rocznie na wsparcie techniczne lub poświęcać na to 2-4 godziny miesięcznie.</p>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Dostosowanie wyglądu</h3>
+        <p class="mb-4 text-gray-700">Godzina pracy programisty WordPress/WooCommerce to 100-200 zł. Programista PrestaShop jest trudniejszy do znalezienia i kosztuje 120-250 zł za godzinę. Jeśli planujesz duże modyfikacje szablonu, ta różnica się sumuje.</p>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Bezpieczeństwo</h3>
+        <p class="mb-4 text-gray-700">WordPress jest najczęściej atakowanym CMS-em na świecie. Więcej wtyczek to więcej potencjalnych luk. Płatne rozwiązania bezpieczeństwa (Wordfence Premium, Sucuri) kosztują 300-800 zł rocznie. PrestaShop ma mniej ataków, bo jest mniej popularny, ale nadal wymaga monitorowania.</p>
+
+        <p class="mb-4 text-gray-700">Szczegółowe informacje o WooCommerce znajdziesz na <a href="woocommerce.html" class="text-violet-700 hover:text-violet-900 underline">dedykowanej podstronie o WooCommerce</a>.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Kiedy PrestaShop jest tańszy w dłuższej perspektywie?</h2>
+
+        <p class="mb-4 text-gray-700">Przy sklepie z ponad 500 produktami i kilkudziesięcioma zamówieniami dziennie PrestaShop zaczyna się opłacać. Ma lepsze wbudowane narzędzia do zarządzania magazynem, cenami i promocjami. Na WooCommerce te same funkcje wymagają 3-5 płatnych wtyczek, które trzeba odnawiać co roku.</p>
+
+        <p class="mb-4 text-gray-700">Sklep rosnący powyżej 1000 produktów na WooCommerce zaczyna potrzebować droższego hostingu i optymalizacji wydajności. PrestaShop lepiej radzi sobie z dużą ilością danych bez dodatkowych nakładów. Więcej o tym, <a href="dla-kogo.html" class="text-violet-700 hover:text-violet-900 underline">która platforma jest lepsza dla jakiego biznesu</a>, znajdziesz na osobnej podstronie.</p>
+
+        <div class="bg-violet-50 border-l-4 border-violet-600 p-6 rounded-r-lg mt-10">
+            <h2 class="text-2xl font-semibold text-gray-900 mb-4">Podsumowanie</h2>
+            <p class="mb-4 text-gray-700">WooCommerce jest tańszy na starcie. Pierwszy rok to wydatek od 440 zł przy minimalnej konfiguracji. PrestaShop wymaga większego budżetu początkowego (od 960 zł), ale oferuje więcej gotowych funkcji e-commerce bez dodatkowych opłat. Przy średnim i dużym sklepie roczne koszty utrzymania obu platform wyrównują się, a PrestaShop może okazać się oszczędniejszy dzięki mniejszej liczbie potrzebnych rozszerzeń.</p>
+            <p class="text-gray-700">Nie patrz tylko na cenę silnika. Policz czas, który poświęcisz na konfigurację, aktualizacje i rozwiązywanie problemów. To zwykle największy koszt prowadzenia sklepu internetowego.</p>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-500 text-sm mt-16">
+        <div class="max-w-5xl mx-auto px-4 py-8 text-center">
+            <p>&copy; 2026 WP vs PrestaShop - porównanie platform e-commerce</p>
+        </div>
+    </footer>
+
+    <script>
+    document.getElementById('menu-toggle').addEventListener('click', function() {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    </script>
+</body>
+</html>

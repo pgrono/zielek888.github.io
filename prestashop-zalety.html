@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrestaShop - zalety i wady platformy e-commerce</title>
+    <meta name="description" content="Rzetelna ocena PrestaShop jako platformy sklepowej. Zalety, wady, ekosystem modułów i najlepsze zastosowania dla polskich sklepów internetowych.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans leading-relaxed">
+    <header class="bg-violet-800 text-white sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-bold tracking-tight">WP vs PrestaShop</a>
+            <nav class="hidden md:flex gap-5 text-sm text-violet-200">
+                <a href="index.html" class="hover:text-white transition-colors">Start</a>
+                <a href="porownanie.html" class="hover:text-white transition-colors">Porównanie</a>
+                <a href="woocommerce.html" class="hover:text-white transition-colors">WooCommerce</a>
+                <a href="prestashop-zalety.html" class="hover:text-white transition-colors">PrestaShop</a>
+                <a href="koszty.html" class="hover:text-white transition-colors">Koszty</a>
+                <a href="migracja.html" class="hover:text-white transition-colors">Migracja</a>
+                <a href="dla-kogo.html" class="hover:text-white transition-colors">Dla kogo?</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden text-violet-200 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+        <nav id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2 text-sm text-violet-200 border-t border-violet-700">
+            <a href="index.html" class="block py-1 hover:text-white">Start</a>
+            <a href="porownanie.html" class="block py-1 hover:text-white">Porównanie</a>
+            <a href="woocommerce.html" class="block py-1 hover:text-white">WooCommerce</a>
+            <a href="prestashop-zalety.html" class="block py-1 hover:text-white">PrestaShop</a>
+            <a href="koszty.html" class="block py-1 hover:text-white">Koszty</a>
+            <a href="migracja.html" class="block py-1 hover:text-white">Migracja</a>
+            <a href="dla-kogo.html" class="block py-1 hover:text-white">Dla kogo?</a>
+        </nav>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-4 py-12">
+        <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">PrestaShop &ndash; zalety i wady platformy e-commerce</h1>
+
+        <p class="mb-4 text-gray-700">PrestaShop to platforma stworzona od zera do sprzedaży internetowej. Nie jest dodatkiem do bloga, nie jest wtyczką do CMS-a. Jest samodzielnym systemem e-commerce, który od 2007 roku rozwija się z myślą o jednym celu: prowadzeniu sklepu internetowego.</p>
+
+        <p class="mb-4 text-gray-700">Pracowałem z PrestaShop przy kilkunastu projektach. Niektóre rzeczy robił lepiej niż cokolwiek innego. Inne wymagały cierpliwości. Ten artykuł to szczera ocena, bez pomijania wad.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Czym jest PrestaShop?</h2>
+
+        <p class="mb-4 text-gray-700">PrestaShop to otwartoźródłowa (open source) platforma e-commerce napisana w PHP. Została stworzona we Francji i jest szczególnie popularna w Europie. W Polsce, Hiszpanii, Francji i Włoszech ma silną pozycję. Według danych z 2025 roku działa na niej ponad 300 000 aktywnych sklepów na całym świecie.</p>
+
+        <p class="mb-4 text-gray-700">W odróżnieniu od <a href="woocommerce.html" class="text-violet-700 hover:text-violet-900 underline">WooCommerce</a>, który jest wtyczką do <a href="https://strony.olsztyn.pl/tagi/wordpress" target="_blank" rel="noopener" class="text-violet-700 hover:text-violet-900 underline">WordPressa</a>, PrestaShop nie potrzebuje żadnego dodatkowego systemu. Instalujesz go na hostingu i masz gotowe narzędzie do sprzedaży. Panel administracyjny, katalog produktów, system zamówień, zarządzanie klientami, raporty sprzedażowe, reguły cenowe. Wszystko jest wbudowane.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Zalety PrestaShop</h2>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Kompletne narzędzie e-commerce od startu</h3>
+
+        <p class="mb-4 text-gray-700">Po instalacji PrestaShop masz gotowy sklep. Nie musisz szukać wtyczki do wariantów produktów, bo warianty są wbudowane. Nie potrzebujesz osobnego rozszerzenia do stanów magazynowych, reguł cenowych czy grup klientów. To wszystko jest w rdzeniu systemu.</p>
+
+        <p class="mb-4 text-gray-700">Dla porównania: w WooCommerce zarządzanie wariantami powyżej 50 kombinacji jest problematyczne. PrestaShop obsługuje produkty z setkami kombinacji (np. rozmiar + kolor + materiał) bez dodatkowych wtyczek i bez spadku wydajności.</p>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Zarządzanie produktami i wariantami</h3>
+
+        <p class="mb-4 text-gray-700">Panel produktowy PrestaShop jest rozbudowany. Możesz ustawić cenę hurtową i detaliczną, wagę, wymiary, czas dostawy, zdjęcia per wariant, osobne stany magazynowe dla każdej kombinacji. Dla sklepu z odzieżą czy elektroniką to ogromna wygoda.</p>
+
+        <ul class="list-disc pl-6 mb-6 space-y-2 text-gray-700">
+            <li>Automatyczne generowanie kombinacji atrybutów (np. 5 kolorów x 8 rozmiarów = 40 wariantów jednym kliknięciem)</li>
+            <li>Osobne zdjęcia, ceny i stany dla każdej kombinacji</li>
+            <li>Produkty wirtualne, paczki produktów, produkty z załącznikami</li>
+            <li>Import i eksport katalogu przez CSV</li>
+        </ul>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Wielojęzyczność i wielowalutowość</h3>
+
+        <p class="mb-4 text-gray-700">PrestaShop obsługuje wiele języków i walut z poziomu rdzenia. Nie potrzebujesz płatnych wtyczek typu WPML (która w WordPressie kosztuje 39 EUR rocznie). Dodajesz język, tłumaczysz treści i gotowe. Dla polskiego sklepu, który chce sprzedawać do Czech lub Niemiec, to spora oszczędność czasu i pieniędzy.</p>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">System rabatowy i reguły cenowe</h3>
+
+        <p class="mb-4 text-gray-700">Wbudowany system reguł cenowych pozwala tworzyć promocje bez żadnych dodatków. Rabaty procentowe, kwotowe, darmowa dostawa od określonej kwoty, kupony z datą ważności, promocje dla grup klientów. Możesz ustawić regułę: "klienci z grupy VIP dostają 15% zniżki na kategorię buty w terminie 1-15 marca". W WooCommerce coś takiego wymaga osobnej wtyczki.</p>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Panel z analityką</h3>
+
+        <p class="mb-4 text-gray-700">Dashboard PrestaShop pokazuje przychody, liczbę zamówień, średnią wartość koszyka, najpopularniejsze produkty i konwersję. Dane za dzień, tydzień, miesiąc, rok. To nie zastąpi Google Analytics, ale daje szybki wgląd w kondycję sklepu bez opuszczania panelu.</p>
+
+        <div class="bg-white rounded-lg p-6 mb-6 shadow-sm border border-gray-100">
+            <p class="text-gray-700">PrestaShop w wersji 8.x ma odświeżony panel administracyjny oparty na Symfony. Jest szybszy i bardziej intuicyjny niż w starszych wersjach. Jeśli ktoś próbował PrestaShop 1.6 i zraził się, warto dać szansę wersji 8.</p>
+        </div>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Wady PrestaShop</h2>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Mniejsza społeczność niż WordPress</h3>
+
+        <p class="mb-4 text-gray-700">To fakt. WordPress ma 40% rynku CMS, PrestaShop jest niszowy. Mniej poradników, mniej odpowiedzi na Stack Overflow, mniej filmów na YouTube. Polskie forum PrestaShop jest aktywne, ale nie dorównuje objętością zasobom WordPressa. Trzeba się z tym liczyć.</p>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Płatne moduły</h3>
+
+        <p class="mb-4 text-gray-700">Oficjalny marketplace PrestaShop Addons ma tysiące modułów, ale większość jest płatna. Ceny zaczynają się od 30 EUR za prosty moduł, a rozbudowane rozszerzenia kosztują 100-200 EUR. To jednorazowe opłaty (nie subskrypcje), ale początkowy koszt może zaskoczyć. Z drugiej strony, płatne moduły są zwykle lepiej utrzymane niż darmowe wtyczki z repozytorium WordPressa.</p>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Wymagania hostingowe</h3>
+
+        <p class="mb-4 text-gray-700">PrestaShop potrzebuje hostingu z PHP 7.4+ (zalecane 8.1), MySQL 5.6+ i minimum 256 MB pamięci PHP. Nie zadziała na najtańszym hostingu za 5 zł miesięcznie. Potrzebny jest serwer z SSD, opcache i odpowiednią konfiguracją. Koszt dobrego hostingu to 30-80 zł miesięcznie.</p>
+
+        <h3 class="text-xl font-medium text-gray-900 mt-8 mb-3">Krzywa uczenia się panelu</h3>
+
+        <p class="mb-4 text-gray-700">Panel PrestaShop ma więcej opcji niż WooCommerce. To zaleta dla zaawansowanych użytkowników, ale wada dla początkujących. Trzeba poświęcić kilka godzin na poznanie struktury panelu: zakładki Katalog, Zamówienia, Klienci, Statystyki, Moduły, Wygląd, Międzynarodowe. Po tygodniu staje się to naturalne, ale pierwszy kontakt może przytłoczyć.</p>
+
+        <h2 class="text-2xl font-semibold text-gray-900 mt-10 mb-4">Ekosystem modułów PrestaShop</h2>
+
+        <p class="mb-4 text-gray-700">Oficjalny marketplace to nie jedyne źródło modułów. Istnieją niezależni dostawcy, którzy tworzą rozszerzenia często lepsze i tańsze niż te oficjalne. W Polsce godnym polecenia dostawcą jest <a href="https://prestasoft.pl" target="_blank" rel="noopener" class="text-violet-700 hover:text-violet-900 underline">Prestasoft.pl</a>, który oferuje sprawdzone moduły dostosowane do potrzeb polskiego rynku: integracje z kurierami, systemy fakturowania, moduły płatności i narzędzia SEO.</p>
+
+        <p class="mb-4 text-gray-700">Zaletą korzystania z polskich dostawców modułów jest wsparcie techniczne w języku polskim i znajomość lokalnych realiów. Moduł do generowania faktur musi znać polskie przepisy podatkowe. Integracja z InPostem musi obsługiwać Paczkomaty. Lokalni dostawcy rozumieją te potrzeby lepiej niż firmy z Francji czy Hiszpanii.</p>
+
+        <ul class="list-disc pl-6 mb-6 space-y-2 text-gray-700">
+            <li>Oficjalny marketplace: ponad 4000 modułów i szablonów</li>
+            <li>Niezależni dostawcy, w tym polscy producenci jak <a href="https://prestasoft.pl" target="_blank" rel="noopener" class="text-violet-700 hover:text-violet-900 underline">Prestasoft.pl</a></li>
+            <li>Możliwość tworzenia własnych modułów (dokumentacja na devdocs.prestashop-project.org)</li>
+            <li>Moduły jednorazowo płatne, bez subskrypcji</li>
+        </ul>
+
+        <p class="mb-4 text-gray-700">Warto też wiedzieć, że PrestaShop 8 oparty jest na frameworku Symfony. Dla programistów PHP to dobra wiadomość, bo Symfony jest standardem branżowym. Tworzenie własnych modułów jest łatwiejsze i bardziej przewidywalne niż pisanie wtyczek do WordPressa.</p>
+
+        <p class="mb-4 text-gray-700">Jeśli chcesz zobaczyć, jak wypada PrestaShop w bezpośrednim zestawieniu z WooCommerce, przeczytaj nasze <a href="porownanie.html" class="text-violet-700 hover:text-violet-900 underline">szczegółowe porównanie obu platform</a>. Omówienie kosztów znajdziesz w artykule o <a href="koszty.html" class="text-violet-700 hover:text-violet-900 underline">budżecie na sklep internetowy</a>. A jeśli zastanawiasz się, która platforma pasuje do Twojego biznesu, sprawdź stronę <a href="dla-kogo.html" class="text-violet-700 hover:text-violet-900 underline">dla kogo jest WooCommerce, a dla kogo PrestaShop</a>.</p>
+
+        <div class="bg-violet-50 border-l-4 border-violet-600 p-6 rounded-r-lg mt-10">
+            <h2 class="text-2xl font-semibold text-gray-900 mb-4">Podsumowanie</h2>
+            <p class="text-gray-700 mb-3">PrestaShop to platforma dla osób, które traktują e-commerce poważnie. Ma wbudowane narzędzia, których WooCommerce wymaga w formie osobnych wtyczek: warianty produktów, reguły cenowe, wielojęzyczność, zarządzanie stanami magazynowymi i analitykę sprzedaży.</p>
+            <p class="text-gray-700 mb-3">Ma swoje wady. Mniejsza społeczność, płatne moduły i wyższy próg wejścia to realne ograniczenia. Ale jeśli budujesz sklep z katalogiem powyżej 500 produktów, planujesz sprzedaż zagraniczną lub potrzebujesz rozbudowanego zarządzania wariantami, PrestaShop jest lepszym fundamentem niż wtyczka do systemu blogowego.</p>
+            <p class="text-gray-700">Warto zacząć od wersji 8.x, wybrać sprawdzony hosting i zaopatrzyć się w moduły od zaufanego dostawcy. Reszta to kwestia nauki panelu i konfiguracji pod własny biznes.</p>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-500 text-sm mt-16">
+        <div class="max-w-5xl mx-auto px-4 py-8 text-center">
+            <p>&copy; 2026 WP vs PrestaShop - porównanie platform e-commerce</p>
+        </div>
+    </footer>
+
+    <script>
+    document.getElementById('menu-toggle').addEventListener('click', function() {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    </script>
+</body>
+</html>
